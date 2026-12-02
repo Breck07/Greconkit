@@ -1,4 +1,4 @@
-# portscanner
+# Greconkit
 
 A lightweight, concurrent TCP port scanner written in Go using goroutines and the standard `net` library.
 
